@@ -1,0 +1,212 @@
+/* General Body & Background */ 
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, red, orange);
+}
+
+/* Container for all pages */
+.container {
+    background-color: #fff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    width: 400px;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* Header with welcome & logout */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 0 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Welcome text */
+.header h2 {
+    margin: 0;
+    font-size: 18px;
+    color: purple;
+}
+
+/* Logout button in header */
+.btn-logout {
+    background-color: purple;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
+}
+.btn-logout:hover {
+    background-color: #b71c1c;
+    text-decoration: none;
+}
+
+/* Task Form */
+form#taskForm {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+form#taskForm input[type="text"],
+form#taskForm select {
+    flex: 1;
+    padding: 12px 10px;
+    margin-right: 5px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+input:focus,
+select:focus {
+    border-color: #c62828;
+    box-shadow: 0 0 8px rgba(198,40,40,0.5);
+}
+form#taskForm select {
+    flex: none;
+    margin-right: 5px;
+}
+form#taskForm button,
+button {
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+form#taskForm button:hover,
+button:hover {
+    background-color: #b71c1c;
+}
+
+/* Login/Register Forms */
+.container form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+.container form input,
+.container form select {
+    width: 100%;
+    padding: 12px 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.container form input:focus,
+.container form select:focus {
+    border-color: #c62828;
+    box-shadow: 0 0 8px #800080;
+}
+.container form button {
+    width: 100%;
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+.container form button:hover {
+    background-color: #b71c1c;
+}
+
+/* Scrollable Task List */
+.task-container {
+    flex: 1;
+    overflow-y: auto;
+    margin-top: 10px;
+}
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.task-list li {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+.task-list li.done {
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+.task-list li:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Task Priorities with your requested colors */
+.task-high { background: linear-gradient(135deg, #2196f3, #64b5f6); }   /* Blue */
+.task-medium { background: linear-gradient(135deg, #708238, #aec421); color: #000; } /* Olive */
+.task-low { background: linear-gradient(135deg, #4caf50, #81c784); }    /* Green */
+
+/* Buttons inside tasks */
+.btn { 
+    margin-left: 5px; 
+    padding: 4px 8px; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    color: white; 
+    text-decoration: none; 
+}
+.btn-toggle { background-color: #1976d2; }
+.btn-toggle:hover { background-color: #1565c0; }
+.btn-delete { background-color: #d32f2f; }
+.btn-delete:hover { background-color: #b71c1c; }
+.btn-edit { background-color: #009688; }
+.btn-edit:hover { background-color: #00796b; }
+
+/* Error / Info messages */
+.error {
+    color: #d32f2f;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Links */
+p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+a {
+    color: #ff9800;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover {
+    text-decoration: underline;
+}
